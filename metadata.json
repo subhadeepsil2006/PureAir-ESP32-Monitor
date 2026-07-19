@@ -1,0 +1,6 @@
+
+{
+  "name": "PureAir ESP32 Monitor",
+  "description": "A high-performance real-time air quality monitoring dashboard that connects to ESP-32 modules via Web Serial. Features AI-driven health insights using Gemini to analyze sensor data trends.",
+  "requestFramePermissions": []
+}
